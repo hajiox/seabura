@@ -198,17 +198,17 @@ export default function PorkBackfatLanding() {
                 {
                   icon: <Soup className="w-12 h-12 mx-auto text-amber-800" />,
                   title: "コク (旨味の層) を増す",
-                  desc: "背脂は「アミノ酸」「脂肪酸」「コラーゲン分解物」を含み、スープの旨味を物理的にも化学的にも“厚く”します。",
+                  desc: "背脂は「アミノ酸」「脂肪酸」「コラーゲン分解物」を含み、スープの旨味を物理的にも化学的にも厚くします。",
                 },
                 {
                   icon: <Thermometer className="w-12 h-12 mx-auto text-amber-800" />,
                   title: "スープの熱を逃さず、口当たりがまろやかに",
-                  desc: "脂の膜がスープ表面を覆い冷めにくくし、口に入れた瞬間、トロッとした“まろみ”が舌に残ります。",
+                  desc: "脂の膜がスープ表面を覆い冷めにくくし、口に入れた瞬間、トロッとしたまろみが舌に残ります。",
                 },
                 {
                   icon: <Combine className="w-12 h-12 mx-auto text-amber-800" />,
                   title: "味の一体感とパンチを出す",
-                  desc: "背脂がタレ・出汁・香味油を“まとめる”潤滑剤のように働き、スープに粘度と深みが生まれます。",
+                  desc: "背脂がタレ・出汁・香味油をまとめる潤滑剤のように働き、スープに粘度と深みが生まれます。",
                 },
               ].map((reason, index) => (
                 <div key={index} className="bg-stone-50 p-8 rounded-lg border border-stone-200">
@@ -218,6 +218,85 @@ export default function PorkBackfatLanding() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Other Dishes Section */}
+      <section className="py-24 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+              ラーメン以外にもこんな料理に使用できます。
+            </h2>
+            <p className="text-lg text-gray-600 mb-3">背脂のコクと旨味がいつもの料理をワンランクアップ！</p>
+            <div className="w-24 h-1 bg-amber-800 mx-auto rounded-full"></div>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            {/* チャーハン */}
+            <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+              <div className="relative aspect-square w-full">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/sato_shouhiko__--ar_11_--v_7_42f5da59-5f7d-48f5-afcc-9abb409bc440_3-zqD4wKJlbOfwDA4e0dX4y9xzUdtgTE.png"
+                  alt="背脂を使ったチャーハン"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-bold text-gray-800 mb-2">チャーハン</h3>
+                <p className="text-gray-600 mb-4">お店の味を完全再現</p>
+                <div className="bg-amber-50 border border-amber-200 rounded-lg p-3">
+                  <p className="text-sm font-semibold text-amber-800">使用量目安</p>
+                  <p className="text-sm text-amber-700">1人前に半分又は1/3袋</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 中華スープ */}
+            <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+              <div className="relative aspect-square w-full">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/sato_shouhiko__--v_7_9729baa6-3eb7-47e4-b1bc-7726f5db5c09_1-XLtY8XPmarG19oVnze9lRZxkQsUQTG.png"
+                  alt="背脂を使った中華スープ"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-bold text-gray-800 mb-2">中華スープ</h3>
+                <p className="text-gray-600 mb-4">濃厚な旨味が広がるごちそうスープに</p>
+                <div className="bg-amber-50 border border-amber-200 rounded-lg p-3">
+                  <p className="text-sm font-semibold text-amber-800">使用量目安</p>
+                  <p className="text-sm text-amber-700">3人前に半分又は1/3袋</p>
+                </div>
+              </div>
+            </div>
+
+            {/* 野菜炒め */}
+            <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+              <div className="relative aspect-square w-full">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/sato_shouhiko__--oref_httpss.mj.runDOdMqEJkK10_--ow_50_--v_7_30e69dde-d5b8-4564-a3ab-6fa8ed8ce486_3-tz3MRHbsJn1ZT3jozi1VZtgI8ZZqWw.png"
+                  alt="背脂を使った野菜炒め"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-bold text-gray-800 mb-2">野菜炒め</h3>
+                <p className="text-gray-600 mb-4">野菜も背脂で旨味倍増</p>
+                <div className="bg-amber-50 border border-amber-200 rounded-lg p-3">
+                  <p className="text-sm font-semibold text-amber-800">使用量目安</p>
+                  <p className="text-sm text-amber-700">3人前に半分又は1/3袋</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="text-center mt-8">
+            <p className="text-sm text-gray-500">※量はお好みで調整してください</p>
           </div>
         </div>
       </section>
@@ -445,7 +524,7 @@ export default function PorkBackfatLanding() {
         </div>
       </section>
 
-      {/* Shipping and delivery banners */}
+      {/* Purchase Section - Simple version without coupons */}
       <section className="py-16 bg-gray-100">
         <div className="container mx-auto px-4">
           <h3 className="text-2xl font-bold text-center mb-6">ご購入はこちらから</h3>
@@ -470,13 +549,6 @@ export default function PorkBackfatLanding() {
               </Link>
               <h4 className="font-bold mt-4 mb-2 text-center">Yahoo!ショッピング</h4>
               <p className="text-sm text-center">PayPayポイントが貯まる使えるショッピングモールはこちら</p>
-              <div className="mt-3 bg-red-100 border border-red-300 rounded-lg p-3">
-                <p className="text-sm font-bold text-red-700 text-center">
-                  先着100商品限り5％OFFクーポン発行中
-                  <br />
-                  <span className="text-xs">（数量になり次第終了）</span>
-                </p>
-              </div>
             </div>
 
             {/* 楽天市場 */}
@@ -499,13 +571,6 @@ export default function PorkBackfatLanding() {
               </Link>
               <h4 className="font-bold mt-4 mb-2 text-center">楽天市場</h4>
               <p className="text-sm text-center">楽天ポイントが使える国内最大級のショッピングモールはこちら</p>
-              <div className="mt-3 bg-blue-100 border border-blue-300 rounded-lg p-3">
-                <p className="text-sm font-bold text-blue-700 text-center">
-                  先着100商品限り5％OFFクーポン発行中
-                  <br />
-                  <span className="text-xs">（数量になり次第終了）</span>
-                </p>
-              </div>
             </div>
 
             {/* Amazon */}
@@ -528,13 +593,6 @@ export default function PorkBackfatLanding() {
               </Link>
               <h4 className="font-bold mt-4 mb-2 text-center">Amazon</h4>
               <p className="text-sm text-center">世界最大のショッピングモールでのお買い物はこちら</p>
-              <div className="mt-3 bg-green-100 border border-green-300 rounded-lg p-3">
-                <p className="text-sm font-bold text-green-700 text-center">
-                  先着100商品限り5％OFFクーポン発行中
-                  <br />
-                  <span className="text-xs">（数量になり次第終了）</span>
-                </p>
-              </div>
             </div>
           </div>
         </div>
