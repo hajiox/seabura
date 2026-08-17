@@ -23,6 +23,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         alt: "プロ仕様無添加背脂 - 国産豚100％使用",
+        type: "image/jpeg",
       },
     ],
     locale: "ja_JP",
@@ -39,6 +40,8 @@ export const metadata: Metadata = {
       {
         url: ogImage,
         alt: "プロ仕様無添加背脂 - 国産豚100％使用",
+        width: 1200,
+        height: 630,
       },
     ],
     site: "@aizu_brand_kan",
