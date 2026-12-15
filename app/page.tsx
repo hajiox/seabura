@@ -1,7 +1,6 @@
 "use client"
 
 import Image from "next/image"
-import { useEffect } from "react"
 import { Card, CardContent, CardTitle, CardHeader } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Check, Star, Soup, Thermometer, Combine } from "lucide-react"
@@ -18,17 +17,6 @@ declare global {
 }
 
 export default function PorkBackfatLanding() {
-  // useEffect部分を更新
-  useEffect(() => {
-    // Google Analytics ページビュー
-    if (typeof window !== "undefined" && window.gtag) {
-      window.gtag("config", "G-2EJ6JCB9N2", {
-        page_title: "プロ仕様無添加背脂 - ランディングページ",
-        page_location: window.location.href,
-      })
-    }
-  }, [])
-
   // handlePurchaseClick関数を更新
   const handlePurchaseClick = (size: string, marketplace: string) => {
     console.log(`Purchase clicked: ${size} - ${marketplace}`)
@@ -528,6 +516,20 @@ export default function PorkBackfatLanding() {
       <section className="py-16 bg-gray-100">
         <div className="container mx-auto px-4">
           <h3 className="text-2xl font-bold text-center mb-6">ご購入はこちらから</h3>
+          <a
+            href="https://www.aizubrandhall.com/view/page/seabura"
+            target="_blank"
+            rel="noopener"
+            data-shop-position="purchase"
+            style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16, maxWidth: 850, margin: "16px auto 24px", padding: "15px 20px", borderRadius: 12, background: "#00634c", color: "#fff", lineHeight: 1.55, textAlign: "left", textDecoration: "none" }}
+          >
+            <span>
+              <strong style={{ display: "block", color: "#fff", fontSize: 17 }}>公式オンラインショップで見る</strong>
+              <span style={{ display: "block", color: "#effff9", fontSize: 14 }}>国産豚背脂　8個入り・24個入りを選ぶ</span>
+              <small style={{ color: "#effff9", fontSize: 12 }}>公式店の価格・送料はリンク先でご確認ください。</small>
+            </span>
+            <span aria-hidden="true" style={{ fontSize: 23 }}>→</span>
+          </a>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-0">
             {/* Yahoo!ショッピング */}
             <div className="bg-[#ffdddd] p-6">

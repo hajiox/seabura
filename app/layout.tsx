@@ -83,7 +83,7 @@ export default function RootLayout({
           `}
         </Script>
       </head>
-      <body>{children}</body>
+      <body>{children}<script src="/official-shop.js" defer /></body>
     </html>
   )
 }
